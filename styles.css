@@ -27,7 +27,7 @@ nav a:hover, .wordmark:hover { text-decoration: underline; }
 
 .hero {
   display: grid; grid-template-columns: 1.08fr 1fr; align-items: end;
-  column-gap: 2.5rem; padding-block: clamp(2.6rem, 7vw, 6rem);
+  column-gap: 2.5rem; padding-block: clamp(2rem, 5vw, 4.5rem);
 }
 .role { grid-column: 1 / -1; color: var(--muted); font-size: .9rem; font-weight: 650; margin: 0 0 .65rem; }
 h1, h2, h3, h4 { color: var(--ink); line-height: 1.13; }
@@ -51,6 +51,7 @@ p { margin: .6rem 0; }
 .stack, .muted, figcaption { color: var(--muted); }
 .stack, figcaption { font-size: .875rem; }
 figure { margin: 0; }
+.more-projects { border-top: 1px solid var(--line); padding-top: .85rem; color: var(--muted); }
 figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: .35rem; }
 figcaption { margin-top: .35rem; }
 .experience { grid-template-columns: minmax(0, .75fr) minmax(0, 1.65fr); }

@@ -22,7 +22,7 @@ The browser test checks layout at desktop and narrow widths, keyboard navigation
 
 ## Release
 
-The intended public origin is `https://adarsh-portfolio-poolbuy.vercel.app/`. Use the existing Vercel project with this repository and serve the repository root as static files. Before merging, verify the preview. After release, verify the signed-out site and its assets at the public origin.
+The intended public origin is `https://adarsh-portfolio-poolbuy.vercel.app/`. Use the existing Vercel project. Connect this repository at its root using the Other preset and serve it as static files. The committed configuration supplies security headers and keeps the engineering notes and tests out of the deployment. Confirm a preview and its assets in a signed-out browser before promoting the release.
 
 [Engineering status](docs/engineering-status.md) tracks review and deployment. [Resume evidence](docs/resume-evidence.md) tracks supported project claims.
 

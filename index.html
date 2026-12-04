@@ -34,7 +34,7 @@
         <p class="role">Software engineer · India</p>
         <h1 id="intro">Adarsh<br>Goswami<span>.</span></h1>
         <div class="hero-description">
-          <p>I build web applications and backend tools, with experience across e-commerce, REST APIs, and relational databases.</p>
+          <p>I build and test web applications, from OpenCart storefronts to Java services and SQLite-backed monitoring tools.</p>
           <p>B.Tech Computer Science and Engineering, SRM Institute of Science and Technology. Full-stack internship at Click Microsystem.</p>
           <div class="links">
             <a class="button" href="#projects">View projects</a>
@@ -48,13 +48,13 @@
         <article class="project">
           <div class="project-info">
             <h3>Inbox Cleaner</h3>
-            <p>Filters a synthetic inbox by sender, subject, and category. Users can select messages in bulk, change read state, confirm a move to Trash, and restore messages.</p>
-            <p>Pure mailbox operations have unit tests. The browser stores read and trash flags locally, so the demo works without an account.</p>
+            <p>A synthetic inbox with sender, subject, and category filters, bulk read-state changes, and reversible Trash.</p>
+            <p>Mailbox rules are tested separately from the UI. Read and Trash state stay in the browser.</p>
             <p class="stack">JavaScript modules · HTML · CSS · Node test runner</p>
             <p class="links"><a href="https://github.com/adarshgoswamii/gmail-cleaner">Repository</a><a href="https://github.com/adarshgoswamii/gmail-cleaner/pull/1">Implementation review</a></p>
           </div>
           <figure>
-            <img src="./images/inbox-cleaner.png" width="1200" height="720" loading="lazy" decoding="async" alt="Sample inbox with an invoice selected and bulk mark and trash controls">
+            <img src="./images/inbox-cleaner.png" width="1200" height="720" alt="Sample inbox with an invoice selected and bulk mark and trash controls">
             <figcaption>Inbox Cleaner running with synthetic messages.</figcaption>
           </figure>
         </article>
@@ -74,16 +74,17 @@
         <article class="project">
           <div class="project-info">
             <h3>API Monitor</h3>
-            <p>Schedules status checks and stores outcomes and latency in SQLite. A dashboard shows recent latency, failure details, and availability over retained checks.</p>
+            <p>Schedules endpoint checks, stores results in SQLite, and shows latency, errors, and availability across retained checks. Schedules can be paused without discarding history.</p>
             <p>Samples use deterministic fixtures. Live probes require approved public HTTPS destinations and validate DNS and redirects before connecting.</p>
             <p class="stack">Node.js · SQLite · HTTP · JavaScript · HTML · CSS</p>
             <p class="links"><a href="https://github.com/adarshgoswamii/api-monitor">Repository</a><a href="https://github.com/adarshgoswamii/api-monitor/pull/1">Implementation review</a></p>
           </div>
           <figure>
-            <img src="./images/api-monitor.png" width="1200" height="780" loading="lazy" decoding="async" alt="API Monitor dashboard with two labeled sample endpoints, availability, and response-time measurements">
+            <img src="./images/api-monitor.png" width="1200" height="780" loading="lazy" decoding="async" alt="API Monitor dashboard with sample endpoints, response-time history, and schedule controls">
             <figcaption>API Monitor running with simulated results.</figcaption>
           </figure>
         </article>
+        <p class="more-projects">Explore <a href="https://github.com/adarshgoswamii/contextiq/pull/1">ContextIQ document retrieval</a> and <a href="https://github.com/adarshgoswamii/geosensedoc/pull/1">GeoSenseDoc spatial OCR</a>.</p>
       </section>
       <section class="section" id="experience" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Professional experience</h2>
