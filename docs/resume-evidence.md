@@ -1,6 +1,6 @@
 # Resume evidence
 
-This file supports resume updates with code, tests, and confirmed contributions. The private resume repository currently exposes a README and no editable resume or PDF. No internship end date, business metric, certification, or published demo verification has been added.
+This file supports resume updates with code, tests, and confirmed contributions. The private resume repository currently exposes a README and no editable resume or PDF. List the Click Microsystem internship as **July 2026 – Present** until the end date is officially confirmed. Public demo verification remains pending.
 
 ## PoolBuy
 
@@ -16,14 +16,14 @@ This file supports resume updates with code, tests, and confirmed contributions.
 - **Stack:** JavaScript modules, HTML, CSS, Node.js test runner, Playwright.
 - **Evidence:** [Repository](https://github.com/adarshgoswamii/gmail-cleaner) · [Implementation review](https://github.com/adarshgoswamii/gmail-cleaner/pull/1). At `9410739`, 10 unit tests and one end-to-end browser test passed.
 - **Resume bullet:** Built a synthetic inbox with composable filters, reversible bulk actions and validated local state, and regression-tested it from filtering through restoration.
-- **Limits:** Synthetic messages only. A separate Flask OAuth connector has passed seven mocked-provider tests and one mock OAuth browser test. Live consent and Gmail operations remain unverified. GitHub reports a successful Vercel preview build. Signed-out access to the preview and production URL awaits verification.
+- **Limits:** Synthetic messages only. The production candidate uses synthetic data. The optional Gmail connector is outside this release. GitHub reports a successful Vercel preview build. Signed-out access to the preview and production URL awaits verification.
 - **Relevant roles:** Software Engineer, Full Stack Engineer.
 
 ## PlayWise
 
 - **Implemented work:** Java track catalog, playlist management, substring search, title and artist sort, favorites, FIFO queue and bounded playback history.
 - **Stack:** Java 21, JDK HTTP server, Java Collections, HTML and CSS.
-- **Evidence:** [Repository](https://github.com/adarshgoswamii/playwise) · [Implementation review](https://github.com/adarshgoswamii/playwise/pull/1). At `c65a42a`, four Java test groups and one end-to-end browser test passed locally.
+- **Evidence:** [Repository](https://github.com/adarshgoswamii/playwise) · [Merged implementation](https://github.com/adarshgoswamii/playwise/pull/1). At `c65a42a`, four Java test groups and one end-to-end browser test passed locally.
 - **Resume bullet:** Built a Java playlist manager backed by hash-based track lookup, a balanced title index, and a FIFO queue, with server-rendered controls and tests for duplicates and deletion.
 - **Limits:** Simulated playback and in-memory state. No public live URL.
 - **Relevant roles:** Software Engineer, Backend Engineer, Full Stack Engineer.
@@ -32,7 +32,7 @@ This file supports resume updates with code, tests, and confirmed contributions.
 
 - **Implemented work:** Endpoint registration, scheduled and manual checks, persistent pause and resume, SQLite-backed history, observed availability, latency visualization and failure feedback. Live probe code validates exact host allowlists, DNS answers and redirect targets.
 - **Stack:** Node.js 24, SQLite, HTTPS, JavaScript, HTML and CSS.
-- **Evidence:** [Repository](https://github.com/adarshgoswamii/api-monitor) · [Implementation review](https://github.com/adarshgoswamii/api-monitor/pull/1). At `ba453e9`, 13 tests and one end-to-end browser test passed locally. Tests controlled DNS and HTTP responses. The browser ran the sample scenarios.
+- **Evidence:** [Repository](https://github.com/adarshgoswamii/api-monitor) · [Merged implementation](https://github.com/adarshgoswamii/api-monitor/pull/1). At `ba453e9`, 13 tests and one end-to-end browser test passed locally. Tests controlled DNS and HTTP responses. The browser ran the sample scenarios.
 - **Resume bullet:** Built an endpoint monitoring dashboard with persisted SQLite history, bounded check frequency, and mocked regression tests for DNS restrictions, redirects, and timeouts.
 - **Limits:** Sample history is simulated. Live outbound transport needs validation on a supported host. No public live URL.
 - **Relevant roles:** Software Engineer, Backend Engineer, Full Stack Engineer.
@@ -41,7 +41,7 @@ This file supports resume updates with code, tests, and confirmed contributions.
 
 - **Implemented work:** Browser-local text and Markdown ingestion, overlapping chunk extraction, BM25 ranking, and excerpts linked to inspectable source text.
 - **Stack:** JavaScript modules, HTML and CSS.
-- **Evidence:** [Implementation review](https://github.com/adarshgoswamii/contextiq/pull/1). At `da29599`, six predefined questions returned their expected first source and supporting phrases. Four tests and an end-to-end test passed.
+- **Evidence:** [Repository](https://github.com/adarshgoswamii/contextiq) · [Merged implementation](https://github.com/adarshgoswamii/contextiq/pull/1). At `da29599`, six predefined questions returned their expected first source and supporting phrases. Four tests and an end-to-end test passed.
 - **Resume bullet:** Built offline document retrieval with BM25-ranked passages and source citations, and verified expected top results against six sample questions.
 - **Limits:** Lexical retrieval on a small synthetic corpus. Embeddings and generation are pending.
 - **Relevant roles:** AI Engineer, Backend Engineer, Software Engineer.
@@ -102,4 +102,4 @@ This file supports resume updates with code, tests, and confirmed contributions.
 
 **Stack:** Python, FastAPI, Tesseract, JavaScript, BM25. [ContextIQ](https://github.com/adarshgoswamii/contextiq/pull/1) · [GeoSenseDoc demonstrator](https://github.com/adarshgoswamii/geosensedoc/pull/1)
 
-The portfolio’s HTML, CSS, favicon, and three screenshots total 263,786 uncompressed bytes in the reviewed revision. Sample monitor latencies are fixture data. The [engineering status](engineering-status.md) records commands and deployment checks.
+The portfolio’s HTML, CSS, favicon, and three screenshots total 265,109 uncompressed bytes in the reviewed revision. Sample monitor latencies are fixture data. The [engineering status](engineering-status.md) records commands and deployment checks.

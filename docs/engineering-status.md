@@ -1,6 +1,6 @@
 # Engineering status
 
-Release review on 4 December 2026. The original ten draft PRs contain the current implementations. The production branches are older than the review branches.
+Final release phase on 4 December 2026. Seven of the ten original PRs merged after checks passed. The portfolio and Inbox Cleaner sample remain open for production verification. The optional Gmail connector remains deferred.
 
 | Release candidate | Verified work | PR and tested revision |
 | --- | --- | --- |
@@ -13,7 +13,7 @@ Release review on 4 December 2026. The original ten draft PRs contain the curren
 | TradeOS | Simulated roles, supplier setup, one order per approved request, local activity history, and keyboard feedback. Authentication and server persistence remain planned. | [TradeOS PR](https://github.com/adarshgoswamii/tradeos/pull/1) · `b8b9ae2` |
 | ContextIQ | Local document ingestion, BM25 search, and inspectable source passages. Search appears first on mobile. | [ContextIQ PR](https://github.com/adarshgoswamii/contextiq/pull/1) · `da29599` |
 | GeoSenseDoc demo | Independent English/Spanish OCR demonstrator with term locations and recoverable malformed OCR errors. The original academic artifacts are pending import. | [OCR demo PR](https://github.com/adarshgoswamii/geosensedoc/pull/1) · `afb92d5` |
-| GitHub profile | Confirmed professional context and links to source and PRs | [Profile PR](https://github.com/adarshgoswamii/adarshgoswamii/pull/1) · `f9bbdab` |
+| GitHub profile | Published profile with current internship dates and public source links | [Merged profile PR](https://github.com/adarshgoswamii/adarshgoswamii/pull/1) · `7078505` |
 
 ## Automated verification
 
@@ -37,12 +37,27 @@ Both Python installs respected their lockfiles. Use `UV_CACHE_DIR="$PWD/.uv-cach
 
 ## Measured evidence
 
-The complete portfolio HTML, CSS, favicon, and three project images total **263,786 bytes uncompressed**, measured with `wc -c index.html styles.css images/*.png`. HTML and CSS account for 12,074 of those bytes. These are local asset sizes. The monitor screenshot shows deterministic fixtures. The retrieval and OCR counts describe their small regression datasets.
+The complete portfolio HTML, CSS, favicon, and three project images total **265,109 bytes uncompressed**, measured with `wc -c index.html styles.css images/*.png`. HTML and CSS account for 13,397 of those bytes. These are local asset sizes. The monitor screenshot shows deterministic fixtures. The retrieval and OCR counts describe their small regression datasets.
+
+## GitHub release results
+
+| Merged PR | Main merge commit |
+| --- | --- |
+| [PlayWise](https://github.com/adarshgoswamii/playwise/pull/1) | `58e9443` |
+| [API Monitor](https://github.com/adarshgoswamii/api-monitor/pull/1) | `1583492` |
+| [FlowEngine](https://github.com/adarshgoswamii/flowengine/pull/1) | `6077d1c` |
+| [TradeOS](https://github.com/adarshgoswamii/tradeos/pull/1) | `6bad2bf` |
+| [ContextIQ](https://github.com/adarshgoswamii/contextiq/pull/1) | `ae6a411` |
+| [GeoSenseDoc](https://github.com/adarshgoswamii/geosensedoc/pull/1) | `836ecbc` |
+| [GitHub profile](https://github.com/adarshgoswamii/adarshgoswamii/pull/1) | `6a153d6` |
+
+GitHub showed no required review rules on these main branches. The release used GitHub's standard merge methods with the expected tested head SHA. The branch and review links remain available for audit.
 
 ## Deployment and ownership
 
-- **Inbox Cleaner:** GitHub reports a successful Vercel build on the updated sample PR and on the existing production branch. The [sample preview build](https://vercel.com/poolbuy/gmail-cleaner/5gChcAs2jZ7ynmkXoVBASZPGWuPg) is available through the existing project. The Cloud proxy denied signed-out requests to the preview hostname and the supplied production URL. This verifies build integration only.
-- **Portfolio:** The review branch and current `main` expose no Vercel check through GitHub. The intended `adarsh-portfolio-poolbuy.vercel.app` origin returned a proxy denial. Use the existing portfolio project and confirm its Git connection before release. The portfolio does not present unverified project URLs as live demonstrations.
-- **Backend deployments:** PlayWise and API Monitor are loopback applications. A public service needs a suitable runtime and isolation. The Gmail connector requires an authorized OAuth client and test account. GeoSenseDoc requires Tesseract and pinned model files. FlowEngine, TradeOS, and ContextIQ can be served as static prototypes. This review added no hosting resources and incurred no additional cost.
-- **Security and licensing:** A pattern scan of reachable Git history found no apparent credentials. The single finding was a synthetic invalid-URL fixture. PyPI release metadata returned no active advisories for the 24 locked package versions checked. The six existing MIT project licenses remain applicable, and the OCR demo documents upstream model terms separately from the academic project. The credential and dependency checks are scoped evidence.
-- **Resume:** The supplied internship start is July 2026. A publishable resume and an independently confirmed internship end date are pending. Role-specific copy and verified claims are in [Resume evidence](resume-evidence.md).
+- **Inbox Cleaner:** GitHub confirms the [sample preview build](https://vercel.com/poolbuy/gmail-cleaner/5gChcAs2jZ7ynmkXoVBASZPGWuPg) and a successful Vercel check on the existing main revision. The cloud proxy denied signed-out access to the preview and supplied production URL. The sample PR stays open until that check can run. The sample uses synthetic data and requires no credentials.
+- **Portfolio:** GitHub shows no Vercel check for the review branch or existing main. Chrome returned a tunnel error for the dashboard, and the cloud proxy denied access to the intended public origin. Connect the portfolio repository to the existing Vercel project and verify a signed-out preview before merging.
+- **GitHub Pages:** Static bundles are pushed to [ContextIQ gh-pages](https://github.com/adarshgoswamii/contextiq/tree/gh-pages), [FlowEngine gh-pages](https://github.com/adarshgoswamii/flowengine/tree/gh-pages), and [TradeOS gh-pages](https://github.com/adarshgoswamii/tradeos/tree/gh-pages). Each exact bundle passed its browser suite under a project subpath. GitHub returned HTTP 403 when the integration attempted to enable Pages. An administrator can activate the `gh-pages` branch at the root in each repository's Pages settings. Verify the resulting public URLs before adding live demo links.
+- **Backend releases:** PlayWise and API Monitor require a suitable isolated runtime for public deployment. GeoSenseDoc additionally needs Tesseract and verified model files. The OAuth connector stays in its draft PR. No additional paid resources were created.
+- **Security and licensing:** The reachable-history scan found one synthetic invalid-URL fixture and no apparent credentials. PyPI returned no active advisories for the 24 locked package versions checked. Existing MIT licenses remain in place. The GeoSenseDoc demo documents the upstream OCR model terms and its separation from the academic project.
+- **Resume:** The internship is shown as July 2026 – Present. Role-specific copy and evidence for all four roles are in [Resume evidence](resume-evidence.md).

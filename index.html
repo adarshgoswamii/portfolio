@@ -24,6 +24,7 @@
       <nav aria-label="Main navigation">
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -51,10 +52,12 @@
             <p>A synthetic inbox with sender, subject, and category filters, bulk read-state changes, and reversible Trash.</p>
             <p>Mailbox rules are tested separately from the UI. Read and Trash state stay in the browser.</p>
             <p class="stack">JavaScript modules · HTML · CSS · Node test runner</p>
-            <p class="links"><a href="https://github.com/adarshgoswamii/gmail-cleaner">Repository</a><a href="https://github.com/adarshgoswamii/gmail-cleaner/pull/1">Implementation review</a></p>
+            <p class="links"><a href="https://github.com/adarshgoswamii/gmail-cleaner">Source</a><a href="https://github.com/adarshgoswamii/gmail-cleaner/pull/1">Sample release review</a></p>
           </div>
           <figure>
-            <img src="./images/inbox-cleaner.png" width="1200" height="720" alt="Sample inbox with an invoice selected and bulk mark and trash controls">
+            <a class="project-image" href="./images/inbox-cleaner.png" aria-label="Open full-size Inbox Cleaner screenshot">
+              <img src="./images/inbox-cleaner.png" width="1200" height="720" alt="Sample inbox with an invoice selected and bulk mark and trash controls">
+            </a>
             <figcaption>Inbox Cleaner running with synthetic messages.</figcaption>
           </figure>
         </article>
@@ -64,10 +67,12 @@
             <p>Organizes track metadata into playlists, favorites, and a playback queue. The browser submits forms to a Java server that owns the library and playback history.</p>
             <p>A hash map indexes tracks by ID and a balanced tree keeps titles ordered. Playback is simulated and library state resets when the server restarts.</p>
             <p class="stack">Java 21 · JDK HTTP server · Collections · HTML · CSS</p>
-            <p class="links"><a href="https://github.com/adarshgoswamii/playwise">Repository</a><a href="https://github.com/adarshgoswamii/playwise/pull/1">Implementation review</a></p>
+            <p class="links"><a href="https://github.com/adarshgoswamii/playwise">Source</a><a href="https://github.com/adarshgoswamii/playwise/pull/1">Merged changes</a></p>
           </div>
           <figure>
-            <img src="./images/playwise.png" width="1200" height="720" loading="lazy" decoding="async" alt="PlayWise track library next to the listening queue and recent playback history">
+            <a class="project-image" href="./images/playwise.png" aria-label="Open full-size PlayWise screenshot">
+              <img src="./images/playwise.png" width="1200" height="720" loading="lazy" decoding="async" alt="PlayWise track library next to the listening queue and recent playback history">
+            </a>
             <figcaption>PlayWise running in its local Java server.</figcaption>
           </figure>
         </article>
@@ -77,14 +82,24 @@
             <p>Schedules endpoint checks, stores results in SQLite, and shows latency, errors, and availability across retained checks. Schedules can be paused without discarding history.</p>
             <p>Samples use deterministic fixtures. Live probes require approved public HTTPS destinations and validate DNS and redirects before connecting.</p>
             <p class="stack">Node.js · SQLite · HTTP · JavaScript · HTML · CSS</p>
-            <p class="links"><a href="https://github.com/adarshgoswamii/api-monitor">Repository</a><a href="https://github.com/adarshgoswamii/api-monitor/pull/1">Implementation review</a></p>
+            <p class="links"><a href="https://github.com/adarshgoswamii/api-monitor">Source</a><a href="https://github.com/adarshgoswamii/api-monitor/pull/1">Merged changes</a></p>
           </div>
           <figure>
-            <img src="./images/api-monitor.png" width="1200" height="780" loading="lazy" decoding="async" alt="API Monitor dashboard with sample endpoints, response-time history, and schedule controls">
+            <a class="project-image" href="./images/api-monitor.png" aria-label="Open full-size API Monitor screenshot">
+              <img src="./images/api-monitor.png" width="1200" height="780" loading="lazy" decoding="async" alt="API Monitor dashboard with sample endpoints, response-time history, and schedule controls">
+            </a>
             <figcaption>API Monitor running with simulated results.</figcaption>
           </figure>
         </article>
-        <p class="more-projects">Explore <a href="https://github.com/adarshgoswamii/contextiq/pull/1">ContextIQ document retrieval</a> and <a href="https://github.com/adarshgoswamii/geosensedoc/pull/1">GeoSenseDoc spatial OCR</a>.</p>
+        <div class="more-projects">
+          <h3>Additional projects</h3>
+          <ul>
+            <li><a href="https://github.com/adarshgoswamii/contextiq">ContextIQ</a><span>Browser-local document search and source excerpts</span></li>
+            <li><a href="https://github.com/adarshgoswamii/geosensedoc/tree/main/demo">GeoSenseDoc demo</a><span>Bilingual OCR with location highlights</span></li>
+            <li><a href="https://github.com/adarshgoswamii/flowengine">FlowEngine</a><span>Dependency graph editor and stage simulator</span></li>
+            <li><a href="https://github.com/adarshgoswamii/tradeos">TradeOS</a><span>Purchase requests and approval workflow</span></li>
+          </ul>
+        </div>
       </section>
       <section class="section" id="experience" aria-labelledby="experience-heading">
         <h2 id="experience-heading">Professional experience</h2>
@@ -92,7 +107,7 @@
           <div>
             <h3>Click Microsystem</h3>
             <p>Full Stack Developer Intern</p>
-            <p class="muted">Started July 2026</p>
+            <p class="muted"><time datetime="2026-07">July 2026</time> – Present</p>
             <p class="links"><a href="https://clickmicrosystem.in/">Company website</a></p>
           </div>
           <div>
@@ -117,7 +132,7 @@
             <dt>Data and tooling</dt><dd>MySQL, SQLite, Docker, Git, browser automation</dd>
           </dl>
         </section>
-        <section aria-labelledby="education-heading">
+        <section id="education" aria-labelledby="education-heading">
           <h2 id="education-heading">Education</h2>
           <h3>SRM Institute of Science and Technology</h3>
           <p>B.Tech Computer Science and Engineering<br>2022–2026</p>

@@ -16,10 +16,13 @@ test("portfolio serves assets and supports responsive keyboard navigation", asyn
       assert.equal(await page.getByRole("heading", { level: 1 }).count(), 1);
       assert.equal(await page.evaluate(() => Boolean(document.styleSheets[0]?.cssRules.length)), true);
       assert.ok(await page.locator('meta[property="og:image"]').getAttribute("content"));
+      assert.equal(await page.locator("#experience .muted").textContent(), "July 2026 – Present");
+      assert.equal(await page.getByRole("link", { name: "Education", exact: true }).getAttribute("href"), "#education");
       assert.equal((await page.request.get(new URL("images/favicon.png", url).href)).status(), 200);
       for (const image of await page.locator(".project img").all()) {
         await image.scrollIntoViewIfNeeded();
         await image.evaluate(element => element.decode());
+        assert.equal(await image.locator("..").getAttribute("href"), await image.getAttribute("src"));
         assert.ok(await image.evaluate(element => element.naturalWidth > 0 && element.alt.length > 0));
       }
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
