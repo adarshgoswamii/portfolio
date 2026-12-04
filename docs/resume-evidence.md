@@ -1,6 +1,6 @@
 # Resume evidence
 
-This file supports resume updates with code, tests, and confirmed contributions. The private resume repository currently exposes a README and no editable resume or PDF. List the Click Microsystem internship as **July 2026 – Present** until the end date is officially confirmed. Public demo verification remains pending.
+This file supports resume updates with code, tests, and confirmed contributions. The private resume repository currently exposes a README and no editable resume or PDF. List the Click Microsystem internship as **July 2026 – Present** until the end date is officially confirmed. The owner confirmed the ContextIQ, FlowEngine, and TradeOS GitHub Pages demos load publicly.
 
 ## PoolBuy
 
@@ -16,7 +16,7 @@ This file supports resume updates with code, tests, and confirmed contributions.
 - **Stack:** JavaScript modules, HTML, CSS, Node.js test runner, Playwright.
 - **Evidence:** [Repository](https://github.com/adarshgoswamii/gmail-cleaner) · [Implementation review](https://github.com/adarshgoswamii/gmail-cleaner/pull/1). At `9410739`, 10 unit tests and one end-to-end browser test passed.
 - **Resume bullet:** Built a synthetic inbox with composable filters, reversible bulk actions and validated local state, and regression-tested it from filtering through restoration.
-- **Limits:** Synthetic messages only. The production candidate uses synthetic data. The optional Gmail connector is outside this release. GitHub reports a successful Vercel preview build. Signed-out access to the preview and production URL awaits verification.
+- **Limits:** The static release uses synthetic messages and requires no account. GitHub reports a successful Vercel preview build. The owner can smoke-test the [production site](https://gmail-cleaner-eight.vercel.app/) signed out. The optional Gmail connector stays on its separate draft PR.
 - **Relevant roles:** Software Engineer, Full Stack Engineer.
 
 ## PlayWise
@@ -41,15 +41,15 @@ This file supports resume updates with code, tests, and confirmed contributions.
 
 - **Implemented work:** Browser-local text and Markdown ingestion, overlapping chunk extraction, BM25 ranking, and excerpts linked to inspectable source text.
 - **Stack:** JavaScript modules, HTML and CSS.
-- **Evidence:** [Repository](https://github.com/adarshgoswamii/contextiq) · [Merged implementation](https://github.com/adarshgoswamii/contextiq/pull/1). At `da29599`, six predefined questions returned their expected first source and supporting phrases. Four tests and an end-to-end test passed.
+- **Evidence:** [Repository](https://github.com/adarshgoswamii/contextiq) · [Merged implementation](https://github.com/adarshgoswamii/contextiq/pull/1). At `da29599`, six predefined questions returned their expected first source and supporting phrases. Four tests and an end-to-end test passed. [Public demonstration](https://adarshgoswamii.github.io/contextiq/)
 - **Resume bullet:** Built offline document retrieval with BM25-ranked passages and source citations, and verified expected top results against six sample questions.
 - **Limits:** Lexical retrieval on a small synthetic corpus. Embeddings and generation are pending.
 - **Relevant roles:** AI Engineer, Backend Engineer, Software Engineer.
 
 ## FlowEngine and TradeOS
 
-- **FlowEngine** creates a DAG, explains cyclic dependencies, and schedules ready tasks into topological stages. Four tests and one browser test passed at `26682c0`. Use “Built an interactive DAG builder with cycle diagnostics and simulated stage scheduling.” [Implementation review](https://github.com/adarshgoswamii/flowengine/pull/1)
-- **TradeOS** simulates supplier administration, approval and rejection, one order per approved request, and timestamped local history. Five tests and one browser test passed at `b8b9ae2`. Use “Implemented role-gated procurement transitions with integer currency handling and an activity history in a local prototype.” [Implementation review](https://github.com/adarshgoswamii/tradeos/pull/1)
+- **FlowEngine** creates a DAG, explains cyclic dependencies, and schedules ready tasks into topological stages. Four tests and one browser test passed at `26682c0`. Use “Built an interactive DAG builder with cycle diagnostics and simulated stage scheduling.” [Merged implementation](https://github.com/adarshgoswamii/flowengine/pull/1) · [Public demonstration](https://adarshgoswamii.github.io/flowengine/)
+- **TradeOS** simulates supplier administration, approval and rejection, one order per approved request, and timestamped local history. Five tests and one browser test passed at `b8b9ae2`. Use “Implemented role-gated procurement transitions with integer currency handling and an activity history in a local prototype.” [Merged implementation](https://github.com/adarshgoswamii/tradeos/pull/1) · [Public demonstration](https://adarshgoswamii.github.io/tradeos/)
 
 ## GeoSenseDoc
 
@@ -102,4 +102,4 @@ This file supports resume updates with code, tests, and confirmed contributions.
 
 **Stack:** Python, FastAPI, Tesseract, JavaScript, BM25. [ContextIQ](https://github.com/adarshgoswamii/contextiq/pull/1) · [GeoSenseDoc demonstrator](https://github.com/adarshgoswamii/geosensedoc/pull/1)
 
-The portfolio’s HTML, CSS, favicon, and three screenshots total 265,109 uncompressed bytes in the reviewed revision. Sample monitor latencies are fixture data. The [engineering status](engineering-status.md) records commands and deployment checks.
+The portfolio’s HTML, CSS, favicon, and three screenshots total 265,715 uncompressed bytes in the reviewed revision. Sample monitor latencies are fixture data. The [engineering status](engineering-status.md) records commands and deployment checks.

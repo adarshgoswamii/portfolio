@@ -1,6 +1,6 @@
 # Engineering status
 
-Final release phase on 4 December 2026. Seven of the ten original PRs merged after checks passed. The portfolio and Inbox Cleaner sample remain open for production verification. The optional Gmail connector remains deferred.
+Release record for 4 December 2026. The owner confirmed the three GitHub Pages demonstrations and connected the existing portfolio Vercel project. The optional Gmail connector remains on its separate draft PR.
 
 | Release candidate | Verified work | PR and tested revision |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ Both Python installs respected their lockfiles. Use `UV_CACHE_DIR="$PWD/.uv-cach
 
 ## Measured evidence
 
-The complete portfolio HTML, CSS, favicon, and three project images total **265,109 bytes uncompressed**, measured with `wc -c index.html styles.css images/*.png`. HTML and CSS account for 13,397 of those bytes. These are local asset sizes. The monitor screenshot shows deterministic fixtures. The retrieval and OCR counts describe their small regression datasets.
+The complete portfolio HTML, CSS, favicon, and three project images total **265,715 bytes uncompressed**, measured with `wc -c index.html styles.css images/*.png`. HTML and CSS account for 14,003 of those bytes. These are local asset sizes. The monitor screenshot shows deterministic fixtures. The retrieval and OCR counts describe their small regression datasets.
 
 ## GitHub release results
 
@@ -55,9 +55,10 @@ GitHub showed no required review rules on these main branches. The release used 
 
 ## Deployment and ownership
 
-- **Inbox Cleaner:** GitHub confirms the [sample preview build](https://vercel.com/poolbuy/gmail-cleaner/5gChcAs2jZ7ynmkXoVBASZPGWuPg) and a successful Vercel check on the existing main revision. The cloud proxy denied signed-out access to the preview and supplied production URL. The sample PR stays open until that check can run. The sample uses synthetic data and requires no credentials.
-- **Portfolio:** GitHub shows no Vercel check for the review branch or existing main. Chrome returned a tunnel error for the dashboard, and the cloud proxy denied access to the intended public origin. Connect the portfolio repository to the existing Vercel project and verify a signed-out preview before merging.
-- **GitHub Pages:** Static bundles are pushed to [ContextIQ gh-pages](https://github.com/adarshgoswamii/contextiq/tree/gh-pages), [FlowEngine gh-pages](https://github.com/adarshgoswamii/flowengine/tree/gh-pages), and [TradeOS gh-pages](https://github.com/adarshgoswamii/tradeos/tree/gh-pages). Each exact bundle passed its browser suite under a project subpath. GitHub returned HTTP 403 when the integration attempted to enable Pages. An administrator can activate the `gh-pages` branch at the root in each repository's Pages settings. Verify the resulting public URLs before adding live demo links.
+- **Inbox Cleaner:** The [static release PR](https://github.com/adarshgoswamii/gmail-cleaner/pull/1) passed the unit suite, browser workflow, and [Vercel preview build](https://vercel.com/poolbuy/gmail-cleaner/5gChcAs2jZ7ynmkXoVBASZPGWuPg). The production site uses synthetic data and requires no account. Signed-out smoke check: [gmail-cleaner-eight.vercel.app](https://gmail-cleaner-eight.vercel.app/).
+- **Portfolio:** The owner connected `adarshgoswamii/portfolio` to the existing `adarsh-portfolio` Vercel project. The release adds the three independently built Pages demo links and keeps their source links. The browser test verifies each demo and source URL in the page. Signed-out smoke check at the existing public origin: [adarsh-portfolio-poolbuy.vercel.app](https://adarsh-portfolio-poolbuy.vercel.app/).
+- **GitHub Pages:** GitHub reports successful `gh-pages` builds for [ContextIQ](https://adarshgoswamii.github.io/contextiq/), [FlowEngine](https://adarshgoswamii.github.io/flowengine/), and [TradeOS](https://adarshgoswamii.github.io/tradeos/). The owner confirmed all three sites load publicly. Their exact static distributions previously passed browser tests under their project subpaths.
+- **Public verification:** The release shell's proxy returned HTTP 403 during CONNECT to the Vercel and GitHub Pages sites. GitHub deployment and build checks are recorded separately from browser accessibility.
 - **Backend releases:** PlayWise and API Monitor require a suitable isolated runtime for public deployment. GeoSenseDoc additionally needs Tesseract and verified model files. The OAuth connector stays in its draft PR. No additional paid resources were created.
 - **Security and licensing:** The reachable-history scan found one synthetic invalid-URL fixture and no apparent credentials. PyPI returned no active advisories for the 24 locked package versions checked. Existing MIT licenses remain in place. The GeoSenseDoc demo documents the upstream OCR model terms and its separation from the academic project.
 - **Resume:** The internship is shown as July 2026 – Present. Role-specific copy and evidence for all four roles are in [Resume evidence](resume-evidence.md).

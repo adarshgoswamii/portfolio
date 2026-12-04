@@ -18,6 +18,16 @@ test("portfolio serves assets and supports responsive keyboard navigation", asyn
       assert.ok(await page.locator('meta[property="og:image"]').getAttribute("content"));
       assert.equal(await page.locator("#experience .muted").textContent(), "July 2026 – Present");
       assert.equal(await page.getByRole("link", { name: "Education", exact: true }).getAttribute("href"), "#education");
+      for (const [name, slug] of [["ContextIQ", "contextiq"], ["FlowEngine", "flowengine"], ["TradeOS", "tradeos"]]) {
+        assert.equal(
+          await page.getByRole("link", { name: `${name} demo`, exact: true }).getAttribute("href"),
+          `https://adarshgoswamii.github.io/${slug}/`,
+        );
+        assert.equal(
+          await page.getByRole("link", { name: `${name} source`, exact: true }).getAttribute("href"),
+          `https://github.com/adarshgoswamii/${slug}`,
+        );
+      }
       assert.equal((await page.request.get(new URL("images/favicon.png", url).href)).status(), 200);
       for (const image of await page.locator(".project img").all()) {
         await image.scrollIntoViewIfNeeded();
