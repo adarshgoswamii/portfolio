@@ -60,11 +60,46 @@ This file supports resume updates with code, tests, and confirmed contributions.
 - **Limits:** Keep academic claims at the research-scope level until original source and results are available. The demonstrator results cover two fixtures.
 - **Relevant roles:** AI Engineer, Software Engineer.
 
-## Role-specific content
+## Role-specific resume copy
 
-- **Software Engineer:** Lead with PoolBuy and PlayWise. Follow with API Monitor to show testing and reliability. Highlight Java, JavaScript, data structures, SQL and Git.
-- **Backend Engineer:** Lead with PHP MVC and MySQL work on PoolBuy. Emphasize API Monitor's persistence, bounded scheduling and guarded request flow. Use PlayWise to demonstrate collections and server-side state.
-- **Full Stack Engineer:** Lead with PoolBuy storefront and backend contributions. Use Inbox Cleaner for accessible UI, state and browser QA. Include Java and REST API experience as relevant.
-- **AI Engineer:** Lead with confirmed GeoSenseDoc research scope and programming foundations. Use ContextIQ and the separate spatial OCR demonstrator as tested applied AI projects. Keep fixture results distinct from academic model and dataset claims.
+### Software Engineer
+
+**Summary:** B.Tech Computer Science and Engineering graduate with full-stack internship experience and hands-on work in web applications, Java data structures, and automated testing.
+
+- Contributed to OpenCart catalog, category, search and checkout features across Twig storefront views, PHP MVC code and MySQL.
+- Built a Java playlist manager using hash-based lookup, a balanced title index and a FIFO queue. Tested duplicate tracks, removal and playback history.
+- Implemented a browser DAG builder that reports dependency cycles and groups independent tasks into execution stages.
+
+**Stack:** Java, JavaScript, PHP, MySQL, Git, Docker. [PlayWise](https://github.com/adarshgoswamii/playwise/pull/1) · [FlowEngine](https://github.com/adarshgoswamii/flowengine/pull/1)
+
+### Backend Engineer
+
+**Summary:** Graduate engineer with PHP MVC and MySQL internship experience and projects involving Java server-side logic, SQLite persistence, and guarded HTTP requests.
+
+- Contributed to product search, authentication, cart and checkout, and REST API integration in an OpenCart application.
+- Built an endpoint monitor with scheduled checks, retained SQLite history and latency reporting. Tested destination restrictions, DNS and redirect handling with controlled responses.
+- Connected a Java playlist catalog and queue to server-rendered HTTP forms, with tests for invalid actions and state transitions.
+
+**Stack:** Java, Node.js, PHP, REST APIs, MySQL, SQLite, Docker. [API Monitor](https://github.com/adarshgoswamii/api-monitor/pull/1) · [PlayWise](https://github.com/adarshgoswamii/playwise/pull/1)
+
+### Full Stack Engineer
+
+**Summary:** Full-stack engineering graduate with e-commerce internship experience across storefront, application, and database layers.
+
+- Customized responsive OpenCart storefront views and contributed to catalog, search, filtering and checkout workflows using Twig, PHP, JavaScript and MySQL.
+- Built a synthetic inbox with search and category filters, bulk read and unread actions, reversible Trash, and browser-local state. Verified its end-to-end workflow with Chromium.
+- Built a local procurement workflow that enforces role and state transitions, records sample approval activity, and prevents duplicate order issuance.
+
+**Stack:** PHP, OpenCart, Twig, JavaScript, HTML, CSS, MySQL, Playwright. [Inbox Cleaner](https://github.com/adarshgoswamii/gmail-cleaner/pull/1) · [TradeOS](https://github.com/adarshgoswamii/tradeos/pull/1)
+
+### AI Engineer
+
+**Summary:** Computer science graduate interested in document understanding and retrieval, with practical work in source-grounded search and bilingual OCR.
+
+- Built offline document retrieval that chunks local text and returns BM25-ranked passages with inspectable citations. Verified the expected top source and phrase for six predefined sample questions.
+- Built a separate FastAPI and Tesseract demonstrator for English and Spanish dispatch images. Matched six expected place names to OCR word boxes across two synthetic documents.
+- Explored OCR, spatial context and geographic entity recognition during the GeoSenseDoc academic project.
+
+**Stack:** Python, FastAPI, Tesseract, JavaScript, BM25. [ContextIQ](https://github.com/adarshgoswamii/contextiq/pull/1) · [GeoSenseDoc demonstrator](https://github.com/adarshgoswamii/geosensedoc/pull/1)
 
 No application performance benchmark is included. The sample monitor latencies are fixture data. The [engineering status](engineering-status.md) records commands and deployment checks.
